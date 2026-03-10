@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { useState } from "react"
 
 export default function Apitester() {
@@ -34,6 +35,9 @@ export default function Apitester() {
   return (
     <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", padding: 40 }}>
       <div style={{ width: "100%", maxWidth: 520, border: "1px solid currentColor", padding: 20 }}>
+        <div style={{ display: "flex", justifyContent: "center", marginBottom: 12 }}>
+          <Image src="/logo.png" alt="Logo" width={120} height={120} />
+        </div>
         <h1 style={{ marginBottom: 12, textAlign: "center" }}>One Eleven Word Sorter</h1>
 
         <div style={{ display: "flex", gap: 10, justifyContent: "center", marginBottom: 12, flexWrap: "wrap" }}>
